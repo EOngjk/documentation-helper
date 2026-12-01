@@ -1,0 +1,32 @@
+[project]
+name = "documentation-helper"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Ong Jun Kye", email = "114164766+EOngjk@users.noreply.github.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "certifi>=2026.11.20",
+    "community>=1.0.0b1",
+    "dotenv>=0.9.9",
+    "langchain>=1.5.2",
+    "langchain-chroma>=1.2.0",
+    "langchain-core>=1.8.5",
+    "langchain-google-genai>=4.5.3",
+    "langchain-openai>=1.8.5",
+    "langchain-pinecone>=0.2.13",
+    "langchain-tavily>=0.2.18",
+    "langchain-text-splitters>=1.2.0",
+    "pinecone>=7.3.0",
+    "requests>=2.34.2",
+    "streamlit>=1.67.0",
+]
+
+[project.scripts]
+documentation-helper = "documentation_helper:main"
+
+[build-system]
+requires = ["uv_build>=0.12.10,<0.13.0"]
+build-backend = "uv_build"
